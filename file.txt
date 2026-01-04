@@ -1,2 +1,7 @@
 Hello from master branch
+<<<<<<< HEAD
 This line is added in the master branch
+=======
+This line is added to the feature branch
+This line includes changes from both the branches
+>>>>>>> feature
